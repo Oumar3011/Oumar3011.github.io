@@ -1,0 +1,272 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oumar Wone — Full Stack & Data</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">OW<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Expérience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-tag">// Bonjour, je suis</p>
+      <h1 class="hero-name">Oumar Wone<span class="dot">.</span></h1>
+      <h2 class="hero-role">
+        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-desc">
+        Double compétence en développement logiciel (web et mobile) et en analyse de données. 
+        Je conçois des applications complètes et aide à la prise de décision grâce à la Business Intelligence.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Voir mon parcours</a>
+        <a href="#contact" class="btn btn-outline">Me contacter</a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:oumarwone221@gmail.com" aria-label="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-window">
+        <div class="code-titlebar">
+          <span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+          <span class="file-name">profil.js</span>
+        </div>
+        <pre class="code-body"><code><span class="c-kw">const</span> <span class="c-var">profil</span> <span class="c-op">=</span> {
+  <span class="c-prop">nom</span><span class="c-op">:</span>    <span class="c-str">"Oumar Wone"</span>,
+  <span class="c-prop">role</span><span class="c-op">:</span>   <span class="c-str">"Full Stack & Data"</span>,
+  <span class="c-prop">skills</span><span class="c-op">:</span> [
+    <span class="c-str">"Java"</span>, <span class="c-str">"Python"</span>,
+    <span class="c-str">"Flutter"</span>, <span class="c-str">"Power BI"</span>,
+  ],
+  <span class="c-prop">ville</span><span class="c-op">:</span>  <span class="c-str">"Dakar, Sénégal"</span>,
+  <span class="c-prop">langues</span><span class="c-op">:</span>[<span class="c-str">"Français"</span>, <span class="c-str">"Anglais"</span>],
+};</code></pre>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section id="about" class="section reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">À propos & Formation</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Étudiant en <strong>MBA 2 en Management et Sécurité des Systèmes d'Information</strong> à l'ISM Dakar, je possède une solide formation technique renforcée par une Licence en Informatique de Gestion de l'UCAO-Dakar.</p>
+          <p>Je combine le développement logiciel (web et mobile) avec l'analyse de données (BI, Big Data) pour offrir des solutions technologiques complètes. J'ai eu l'opportunité de mettre mes compétences en pratique lors de stages au sein de la DSI de la <strong>SENELEC</strong>, en digitalisant leurs systèmes de gestion.</p>
+          <p>Je partage également ma passion en tant qu'enseignant d'informatique à temps partiel chez Academia Apix.</p>
+          <a href="#" class="btn btn-outline" style="margin-top:1.5rem;display:inline-flex;align-items:center;gap:.5rem;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 9h-4V3H9v6H5l7 7 7-7zm-8 2V5h2v6h1.17L12 13.17 9.83 11H11zm-6 7h14v2H5z"/></svg>
+            Télécharger CV
+          </a>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card"><span class="stat-num">3</span><span class="stat-label">Diplômes Tech</span></div>
+          <div class="stat-card"><span class="stat-num">2</span><span class="stat-label">Stages SENELEC</span></div>
+          <div class="stat-card"><span class="stat-num">BI</span><span class="stat-label">Analyse & Data</span></div>
+          <div class="stat-card"><span class="stat-num">∞</span><span class="stat-label">Soif d'apprendre</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section bg-alt reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Compétences Techniques</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Développement & Frameworks</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-name">Java / Spring</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div><span class="skill-pct">90%</span></div>
+            <div class="skill-item"><span class="skill-name">PHP / Laravel</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div><span class="skill-pct">85%</span></div>
+            <div class="skill-item"><span class="skill-name">Dart / Flutter</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div><span class="skill-pct">80%</span></div>
+            <div class="skill-item"><span class="skill-name">Python / Fast API</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Analyste de données & BI</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-name">Business Intelligence</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div><span class="skill-pct">90%</span></div>
+            <div class="skill-item"><span class="skill-name">Power BI</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div><span class="skill-pct">85%</span></div>
+            <div class="skill-item"><span class="skill-name">Big Data</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div><span class="skill-pct">80%</span></div>
+            <div class="skill-item"><span class="skill-name">Analyse de Données</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Bases de Données</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-name">MySQL / PostgreSQL</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div><span class="skill-pct">90%</span></div>
+            <div class="skill-item"><span class="skill-name">Oracle</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div><span class="skill-pct">85%</span></div>
+            <div class="skill-item"><span class="skill-name">MongoDB (NoSQL)</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div><span class="skill-pct">80%</span></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Soft Skills & Divers</h3>
+          <div class="tag-cloud">
+            <span class="tag">Français (Courant)</span>
+            <span class="tag">Anglais (Intermédiaire)</span>
+            <span class="tag">Pédagogie</span>
+            <span class="tag">Sécurité des SI</span>
+            <span class="tag">Management</span>
+            <span class="tag">Lecture</span>
+            <span class="tag">Sport</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Expériences Professionnelles</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Toutes</button>
+        <button class="filter-btn" data-filter="dev">Développement</button>
+        <button class="filter-btn" data-filter="enseignement">Enseignement</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        
+        <article class="project-card featured" data-category="dev">
+          <div class="project-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+          </div>
+          <span class="featured-badge">📍 SENELEC (Juillet - Août 2026)</span>
+          <h3 class="project-title">Digitalisation Gestion d'Agrément</h3>
+          <p class="project-desc">Stage de développement au sein de la Direction des Systèmes d'Information. Participation active au projet de digitalisation du système de gestion d'Agrément.</p>
+          <div class="project-tags"><span>Dev Web</span><span>Systèmes d'Information</span></div>
+        </article>
+
+        <article class="project-card" data-category="dev">
+          <div class="project-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+          </div>
+          <span class="featured-badge" style="color:var(--gray-400);">📍 SENELEC (Mai - Juillet 2025)</span>
+          <h3 class="project-title">Digitalisation Système de Gestion</h3>
+          <p class="project-desc">Stage de développement à la DSI. Implication dans les processus de digitalisation globale des systèmes de gestion internes.</p>
+          <div class="project-tags"><span>Développement</span><span>Digitalisation</span></div>
+        </article>
+
+        <article class="project-card" data-category="enseignement">
+          <div class="project-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg></div>
+          </div>
+          <span class="featured-badge" style="color:var(--gray-400);">📍 Academia Apix (Nov 2025 - Présent)</span>
+          <h3 class="project-title">Enseignant d'Informatique</h3>
+          <p class="project-desc">Enseignement des concepts informatiques fondamentaux et encadrement des apprenants à temps partiel.</p>
+          <div class="project-tags"><span>Pédagogie</span><span>Transmission</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section bg-alt reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Contact</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <h3>Travaillons ensemble</h3>
+          <p>À la recherche d'une opportunité en développement Full Stack ou en analyse de données ? N'hésitez pas à me contacter.</p>
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>oumarwone221@gmail.com</span>
+            </div>
+            <div class="contact-info-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+              <span>77 272 98 00</span>
+            </div>
+            <div class="contact-info-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>Lac Rose, Dakar</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nom</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Sujet</label>
+            <input type="text" id="subject" name="subject" placeholder="De quoi s'agit-il ?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span class="btn-text">Envoyer le message</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <a href="#hero" class="logo">OW<span class="dot">.</span></a>
+      <p>Conçu &amp; développé avec ❤️ — 2026</p>
+      <div class="footer-socials">
+        <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
